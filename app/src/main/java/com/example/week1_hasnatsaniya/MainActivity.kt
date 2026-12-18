@@ -21,7 +21,8 @@ class MainActivity : ComponentActivity() {
             Week1hasnatsaniyaTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Hasna Tsaniya Hidayat",
+                        nim = 607062600007,
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
@@ -31,9 +32,9 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
+fun Greeting(name: String, nim: Long, modifier: Modifier = Modifier) {
     Text(
-        text = "Hello $name!",
+        text = "Nama: $name\n" + "NIM   : $nim",
         modifier = modifier
     )
 }
@@ -42,6 +43,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     Week1hasnatsaniyaTheme {
-        Greeting("Android")
+        Greeting("Hasna Tsaniya Hidayat", 607062600007)
     }
 }
